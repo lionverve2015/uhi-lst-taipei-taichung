@@ -1,0 +1,22 @@
+name: uhi_gpu_blackwell
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy=2.2.6
+  - pandas=2.3.3
+  - scikit-learn=1.7.2
+  - scipy
+  - matplotlib
+  - pyproj
+  - rasterio
+  - jupyterlab
+  - pip
+  - pip:
+      - xgboost==1.7.6
+      - shap==0.49.1
+      - earthengine-api
+      - requests
+      # PyTorch: the experiments used a nightly build (2.12.0.dev, CUDA 12.8) for an RTX 5090 (Blackwell).
+      # Install it with the command on pytorch.org for your GPU, for example:
+      #   pip install --pre torch --index-url https://download.pytorch.org/whl/nightly/cu128

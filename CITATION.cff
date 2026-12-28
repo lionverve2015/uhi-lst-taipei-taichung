@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and configurations for explainable deep learning and hybrid machine learning of urban land surface temperature in Taipei and Taichung, Taiwan"
+authors:
+  - family-names: "Gonzalez Casanova"
+    given-names: "Lionel F."
+    affiliation: "National Taipei University"
+    # orcid: "https://orcid.org/0009-0007-7596-8752"   # ORCID
+version: "v1.0-revision"
+date-released: "2026-12-25"
+license: Apache-2.0
+repository-code: "https://github.com/lionverve2015/uhi-lst-taipei-taichung"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the first Zenodo release
+keywords:
+  - land surface temperature
+  - urban heat island
+  - Landsat
+  - convolutional neural network
+  - explainable AI
+  - Taiwan

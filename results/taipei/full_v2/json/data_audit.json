@@ -1,0 +1,78 @@
+{
+  "city": "Taipei",
+  "data_source": "v2",
+  "n_samples": 39000,
+  "patch_shape": [
+    32,
+    32,
+    10
+  ],
+  "channels": [
+    "SR_B1",
+    "SR_B2",
+    "SR_B3",
+    "SR_B4",
+    "SR_B5",
+    "SR_B6",
+    "SR_B7",
+    "NDVI",
+    "NDBI",
+    "MNDWI"
+  ],
+  "n_features": 22,
+  "nan_patch": 0,
+  "nan_tab": 0,
+  "target_min": 19.717880249023438,
+  "target_max": 63.458282470703125,
+  "target_mean": 39.20602798461914,
+  "target_sd": 6.856056213378906,
+  "unique_locations": 38067,
+  "locations_sampled_more_than_once": 923,
+  "max_repeats_per_location": 3,
+  "frac_samples_at_repeated_locations": 0.04758974358974359,
+  "patch_value_range_per_channel": [
+    [
+      0.0,
+      0.6407850384712219
+    ],
+    [
+      0.0,
+      0.6903949975967407
+    ],
+    [
+      0.0,
+      0.7841975092887878
+    ],
+    [
+      0.0,
+      0.9092950224876404
+    ],
+    [
+      0.0,
+      0.9877250790596008
+    ],
+    [
+      0.0,
+      0.9993575215339661
+    ],
+    [
+      0.0,
+      0.9999075531959534
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "n_scenes": 13,
+  "band1_median": 0.03267750144004822,
+  "bands_are_raw_DN": false
+}

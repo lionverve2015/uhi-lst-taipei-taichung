@@ -1,0 +1,6 @@
+,test R2
+ET on latents of UNTRAINED CNN,0.5450110319587373
+ET on trained latents + 22 tabular,0.677498881824226
+ET on trained latents (main),0.6663034752780536
+CNN head (main),0.6852920055389404
+ET on tabular (main),0.40610086815613655

@@ -1,0 +1,154 @@
+{
+  "n_explained": 643,
+  "additivity_max_abs_error": 4.46931380793103e-12,
+  "additivity_mean_abs_error": 2.456980532282116e-13,
+  "top_k": [
+    44,
+    123,
+    27,
+    118,
+    69,
+    106,
+    14,
+    19,
+    99,
+    79
+  ],
+  "top_k_share_of_total_abs_shap": 0.4141370361272793,
+  "mean_abs_shap_top_k": [
+    0.544456208009505,
+    0.4757192754646246,
+    0.3533565078418169,
+    0.3380171040430237,
+    0.2898787801674499,
+    0.28492775780856044,
+    0.2599110604012319,
+    0.2579765746025209,
+    0.1746954535529211,
+    0.16690586862801476
+  ],
+  "rank_spearman_between_halves": 0.9966981779893792,
+  "top10_overlap_between_halves": 10,
+  "dominant_variable_per_latent": [
+    {
+      "latent": 44,
+      "shap_rank": 1,
+      "top_var_pearson": "SR_B7",
+      "r_pearson": 0.4192601442337036,
+      "top_var_spearman": "SR_B2",
+      "r_spearman": 0.49282714179041864,
+      "group": "Spectral bands (7)"
+    },
+    {
+      "latent": 123,
+      "shap_rank": 2,
+      "top_var_pearson": "B7_B6_ratio",
+      "r_pearson": -0.35168448090553284,
+      "top_var_spearman": "B7_B6_ratio",
+      "r_spearman": -0.384683309443132,
+      "group": "Derived ratios/terms (7)"
+    },
+    {
+      "latent": 27,
+      "shap_rank": 3,
+      "top_var_pearson": "SR_B5",
+      "r_pearson": 0.3671191930770874,
+      "top_var_spearman": "B7_B6_ratio",
+      "r_spearman": -0.4212361500087748,
+      "group": "Spectral bands (7)"
+    },
+    {
+      "latent": 118,
+      "shap_rank": 4,
+      "top_var_pearson": "SR_B1",
+      "r_pearson": 0.3992649018764496,
+      "top_var_spearman": "NDBI",
+      "r_spearman": -0.39938853743940467,
+      "group": "Spectral bands (7)"
+    },
+    {
+      "latent": 69,
+      "shap_rank": 5,
+      "top_var_pearson": "SR_B5",
+      "r_pearson": 0.3335149586200714,
+      "top_var_spearman": "col (raster idx)",
+      "r_spearman": -0.34555927060537434,
+      "group": "Spectral bands (7)"
+    },
+    {
+      "latent": 106,
+      "shap_rank": 6,
+      "top_var_pearson": "NDVI",
+      "r_pearson": -0.2553832530975342,
+      "top_var_spearman": "NDVI",
+      "r_spearman": -0.2812615469175848,
+      "group": "Indices (NDVI, NDBI, MNDWI)"
+    },
+    {
+      "latent": 14,
+      "shap_rank": 7,
+      "top_var_pearson": "SR_B5",
+      "r_pearson": 0.36433231830596924,
+      "top_var_spearman": "B7_B6_ratio",
+      "r_spearman": -0.4182429845983678,
+      "group": "Spectral bands (7)"
+    },
+    {
+      "latent": 19,
+      "shap_rank": 8,
+      "top_var_pearson": "SR_B1",
+      "r_pearson": 0.46104589104652405,
+      "top_var_spearman": "B7_B6_ratio",
+      "r_spearman": -0.41187492613390997,
+      "group": "Spectral bands (7)"
+    },
+    {
+      "latent": 99,
+      "shap_rank": 9,
+      "top_var_pearson": "row^2",
+      "r_pearson": 0.3561799228191376,
+      "top_var_spearman": "NDBI",
+      "r_spearman": -0.38176292020959446,
+      "group": "Position terms (5)"
+    },
+    {
+      "latent": 79,
+      "shap_rank": 10,
+      "top_var_pearson": "row^2",
+      "r_pearson": 0.4677375555038452,
+      "top_var_spearman": "B7_B6_ratio",
+      "r_spearman": -0.5252803681997885,
+      "group": "Position terms (5)"
+    }
+  ],
+  "group_counts_top_k": {
+    "Spectral bands (7)": 6,
+    "Position terms (5)": 2,
+    "Derived ratios/terms (7)": 1,
+    "Indices (NDVI, NDBI, MNDWI)": 1
+  },
+  "variable_attribution_via_latents": {
+    "SR_B1": 0.27613929740187393,
+    "SR_B2": 0.24353836608902024,
+    "SR_B3": 0.2166430092824375,
+    "SR_B4": 0.20310286065580543,
+    "SR_B5": 0.2521310345972255,
+    "SR_B6": 0.14421463735843665,
+    "SR_B7": 0.1481847648962968,
+    "NDVI": 0.225746725895443,
+    "NDBI": 0.27838636407872064,
+    "MNDWI": 0.10086304716688269,
+    "NDVI_NDBI_ratio": 0.10439087113683908,
+    "Veg_minus_Urb": 0.10298991539831151,
+    "B2+B3": 0.2276504911024803,
+    "VisBright_proxy (B4+B3)/B1": 0.12888927905236428,
+    "B4_B3_ratio": 0.2643423798745853,
+    "B5_B6_ratio": 0.2618350274486985,
+    "B7_B6_ratio": 0.270355891196876,
+    "col (raster idx)": 0.20560898600880506,
+    "row (raster idx)": 0.1899719988172209,
+    "col*row": 0.12693674264733307,
+    "col^2": 0.1559139937566604,
+    "row^2": 0.24139140656367372
+  }
+}

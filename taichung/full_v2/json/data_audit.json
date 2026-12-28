@@ -1,0 +1,78 @@
+{
+  "city": "Taichung",
+  "data_source": "v2",
+  "n_samples": 57000,
+  "patch_shape": [
+    32,
+    32,
+    10
+  ],
+  "channels": [
+    "SR_B1",
+    "SR_B2",
+    "SR_B3",
+    "SR_B4",
+    "SR_B5",
+    "SR_B6",
+    "SR_B7",
+    "NDVI",
+    "NDBI",
+    "MNDWI"
+  ],
+  "n_features": 22,
+  "nan_patch": 0,
+  "nan_tab": 0,
+  "target_min": 11.02927303314209,
+  "target_max": 64.63407897949219,
+  "target_mean": 45.65581512451172,
+  "target_sd": 6.338404178619385,
+  "unique_locations": 50284,
+  "locations_sampled_more_than_once": 6175,
+  "max_repeats_per_location": 4,
+  "frac_samples_at_repeated_locations": 0.2261578947368421,
+  "patch_value_range_per_channel": [
+    [
+      0.0,
+      0.9854150414466858
+    ],
+    [
+      0.0,
+      0.9993575215339661
+    ],
+    [
+      0.0,
+      0.9991925358772278
+    ],
+    [
+      0.0,
+      0.9934175610542297
+    ],
+    [
+      0.0,
+      0.9999075531959534
+    ],
+    [
+      0.0,
+      0.9991100430488586
+    ],
+    [
+      0.0,
+      0.9991375803947449
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "n_scenes": 19,
+  "band1_median": 0.07717250287532806,
+  "bands_are_raw_DN": false
+}

@@ -1,0 +1,18 @@
+{
+  "n": 2000,
+  "centre8x8_mass_mean": 0.05414252355694771,
+  "centre8x8_expected_if_uniform": 0.0478515625,
+  "boundary4px_mass_mean": 0.33754846453666687,
+  "boundary_expected_if_uniform": 0.4375,
+  "entropy_norm_mean": 0.9354852861871482,
+  "com_offset_px_mean": 3.0661425862403506,
+  "centre_mass_hot10_vs_cold10": [
+    0.07488270848989487,
+    0.020478224381804466,
+    2.942038536880633e-40
+  ],
+  "noise_stability_spearman_mean": 0.993111675370148,
+  "init_stability_spearman_mean": NaN,
+  "faithful_if_top_gt_random_gt_bottom": false,
+  "note": "Land-cover classes are NDVI/NDBI terciles of the target pixel (proxy); replace with a real land-cover product when available  -> NEEDS EXTERNAL DATA"
+}
